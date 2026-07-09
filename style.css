@@ -1,0 +1,62 @@
+body {
+
+    background:#fcd0fc;
+    font-family:'Times New Roman', Times, serif;
+
+}
+
+
+.container {
+
+    width:600px;
+
+    margin:150px auto;
+
+    background:rgb(189, 154, 230);
+
+    padding:40px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+
+input {
+
+    width:90%;
+
+    padding:10px;
+
+}
+
+
+button {
+
+    margin-top:15px;
+
+    padding:10px 20px;
+
+    background:#7c1cd6;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+}
+
+
+#resposta {
+
+    margin-top:20px;
+
+    background:#e5cbff;
+
+    padding:15px;
+
+    border-radius:10px;
+
+}
